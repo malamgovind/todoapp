@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="todo.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="top">
+        <h2>My Todos</h2>
+        <p>
+          By Simple CURD API →
+          <a href="https://simplecrudapi.com/docs/todos">Todo API link</a>
+        </p>
+      </div>
+      <input id="title" placeholder="Title" />
+      <textarea id="description" placeholder="Description"></textarea>
+      <label>
+        <input type="checkbox" id="completed" />
+      </label>
+      <p class="com">Conform you Completed your Form</p>
+      <button class="add" onclick="submitTodo()">Add / Update Todo</button>
+
+      <div id="todoList"></div>
+
+      <div id="page">
+        <button onclick="prevPage()">← Prev</button>
+        <span id="pageNo">1</span>
+        <button onclick="nextPage()">Next →</button>
+      </div>
+
+      <footer><p>powered by Malam Govind</p></footer>
+    </div>
+    <script src="tod.js"></script>
+  </body>
+</html>

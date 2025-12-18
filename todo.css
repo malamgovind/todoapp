@@ -1,0 +1,88 @@
+body {
+  background: #c0c0c0;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app {
+  background: #fff;
+  width: 500px;
+  padding: 15px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.app .top {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+textarea {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+button {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+
+.com {
+  margin-top: -1.4rem;
+  font-size: 14px;
+  color: #555;
+}
+
+.add {
+  background-color: green;
+  color: white;
+  width: 99%;
+  border-radius: 0.2rem;
+  -webkit-border-radius: 0.2rem;
+  -moz-border-radius: 0.2rem;
+  -ms-border-radius: 0.2rem;
+  -o-border-radius: 0.2rem;
+}
+
+#page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+#page button {
+  padding: 6px 10px;
+  width: 5rem;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#pageNo {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+footer {
+  text-align: center;
+  color: blue;
+  font-weight: 500;
+  background-color: rgb(202, 233, 243);
+  height: 1.5rem;
+  margin-top: 1rem;
+  padding-bottom: 2px;
+}
