@@ -27,16 +27,6 @@ input {
   margin-bottom: 8px;
   padding: 8px;
 }
-textarea {
-  width: 95%;
-  margin-bottom: 8px;
-  padding: 8px;
-}
-button {
-  width: 95%;
-  margin-bottom: 8px;
-  padding: 8px;
-}
 
 .com {
   margin-top: -1.4rem;
@@ -45,7 +35,7 @@ button {
 }
 
 .add {
-  background-color: green;
+  background-color: rgb(0, 124, 128);
   color: white;
   width: 99%;
   border-radius: 0.2rem;
@@ -66,10 +56,9 @@ button {
   padding: 6px 10px;
   width: 5rem;
   border: none;
-  background: #4f46e5;
+  background: #46dae5;
   color: white;
   border-radius: 5px;
-  cursor: pointer;
 }
 
 #pageNo {
@@ -79,10 +68,22 @@ button {
 
 footer {
   text-align: center;
-  color: blue;
+  color: rgb(255, 255, 255);
   font-weight: 500;
-  background-color: rgb(202, 233, 243);
+  background-color: rgb(0, 0, 0);
   height: 1.5rem;
   margin-top: 1rem;
   padding-bottom: 2px;
+}
+
+textarea {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px;
+  line-height: 2rem;
+}
+button {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px;
 }
